@@ -6,7 +6,7 @@ using System.Web.SessionState;
 
 namespace Autofac.Integration.Web.Specification.Test;
 
-public class RegistrationExtensionsFixture
+public class SessionLifetimeTests
 {
     private interface ICounter
     {
@@ -48,7 +48,7 @@ public class RegistrationExtensionsFixture
     }
 
     [Fact]
-    public void VerifyInstanceLifetimeIsSession()
+    public void CacheInSessionCreatesOneInstancePerSession()
     {
         var builder = new ContainerBuilder();
         builder.RegisterType<Counter>().AsSelf().As<ICounter>().CacheInSession();

@@ -6,7 +6,7 @@ using Autofac.Integration.Web.Forms;
 
 namespace Autofac.Integration.Web.Test.Forms;
 
-public class AttributedInjectionModuleFixture
+public class AttributedInjectionModuleTests
 {
     private const string ContextSuppliedString = "ContextSuppliedString";
     private const string ExplicitlyProvidedString = "ExplicitlyProvidedString";
@@ -62,7 +62,7 @@ public class AttributedInjectionModuleFixture
     }
 
     [Fact]
-    public void PropertyInjected()
+    public void GetInjectionBehavior_InjectPropertiesAttribute()
     {
         var context = CreateContext();
         var page = new PropertyInjectedPage();
@@ -74,7 +74,7 @@ public class AttributedInjectionModuleFixture
     }
 
     [Fact]
-    public void PropertyInjectedValueSet()
+    public void GetInjectionBehavior_InjectPropertiesAttributeValueSet()
     {
         var context = CreateContext();
         var page = new PropertyInjectedPage
@@ -89,7 +89,7 @@ public class AttributedInjectionModuleFixture
     }
 
     [Fact]
-    public void UnsetPropertyInjected()
+    public void GetInjectionBehavior_InjectUnsetPropertiesAttribute()
     {
         var context = CreateContext();
         var page = new UnsetPropertyInjectedPage();
@@ -101,7 +101,7 @@ public class AttributedInjectionModuleFixture
     }
 
     [Fact]
-    public void PropertyNotInjectedWhenValueSet()
+    public void GetInjectionBehavior_InjectUnsetPropertiesAttributeValueSet()
     {
         var context = CreateContext();
         var page = new UnsetPropertyInjectedPage
@@ -116,7 +116,7 @@ public class AttributedInjectionModuleFixture
     }
 
     [Fact]
-    public void RequiredPropertyInjectedValueSet()
+    public void GetInjectionBehavior_RequiredMemberValueSet()
     {
         var context = CreateContext();
         var page = new RequiredMemberInjectedPage
@@ -131,7 +131,7 @@ public class AttributedInjectionModuleFixture
     }
 
     [Fact]
-    public void PropertyNotInjected()
+    public void GetInjectionBehavior_NoAttribute()
     {
         var context = CreateContext();
         var page = new NonInjectedPage();
