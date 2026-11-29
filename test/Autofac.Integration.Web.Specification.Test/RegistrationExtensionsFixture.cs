@@ -4,7 +4,7 @@
 using System.Web;
 using System.Web.SessionState;
 
-namespace Autofac.Integration.Web.Test;
+namespace Autofac.Integration.Web.Specification.Test;
 
 public class RegistrationExtensionsFixture
 {

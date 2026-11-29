@@ -7,6 +7,8 @@ Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Autofac.Integration.Web", "
 EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Autofac.Integration.Web.Test", "test\Autofac.Integration.Web.Test\Autofac.Integration.Web.Test.csproj", "{929BAA80-5ED7-484B-81C8-A4ACC9FF2009}"
 EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Autofac.Integration.Web.Specification.Test", "test\Autofac.Integration.Web.Specification.Test\Autofac.Integration.Web.Specification.Test.csproj", "{9B5AE164-94E4-5586-A923-92452E4797F7}"
+EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{CA98653E-FF8F-4A09-BF29-95E75AE8D1EC}"
 	ProjectSection(SolutionItems) = preProject
 		appveyor.yml = appveyor.yml
@@ -29,6 +31,10 @@ Global
 		{929BAA80-5ED7-484B-81C8-A4ACC9FF2009}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{929BAA80-5ED7-484B-81C8-A4ACC9FF2009}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{929BAA80-5ED7-484B-81C8-A4ACC9FF2009}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9B5AE164-94E4-5586-A923-92452E4797F7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9B5AE164-94E4-5586-A923-92452E4797F7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9B5AE164-94E4-5586-A923-92452E4797F7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9B5AE164-94E4-5586-A923-92452E4797F7}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
