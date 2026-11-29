@@ -116,6 +116,18 @@ public class AttributedInjectionModuleTests
     }
 
     [Fact]
+    public void GetInjectionBehavior_NoAttribute()
+    {
+        var context = CreateContext();
+        var page = new NonInjectedPage();
+        var target = new AttributedInjectionModule();
+        var injector = target.GetInjectionBehavior(page);
+        Assert.NotNull(injector);
+        injector.InjectDependencies(context, page);
+        Assert.Null(page.Property);
+    }
+
+    [Fact]
     public void GetInjectionBehavior_RequiredMemberValueSet()
     {
         var context = CreateContext();
@@ -128,18 +140,6 @@ public class AttributedInjectionModuleTests
         Assert.NotNull(injector);
         injector.InjectDependencies(context, page);
         Assert.Equal(ContextSuppliedString, page.Property);
-    }
-
-    [Fact]
-    public void GetInjectionBehavior_NoAttribute()
-    {
-        var context = CreateContext();
-        var page = new NonInjectedPage();
-        var target = new AttributedInjectionModule();
-        var injector = target.GetInjectionBehavior(page);
-        Assert.NotNull(injector);
-        injector.InjectDependencies(context, page);
-        Assert.Null(page.Property);
     }
 
     private IComponentContext CreateContext()
